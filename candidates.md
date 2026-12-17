@@ -92,4 +92,4 @@ platform gate does not guarantee a paid rank, and at an estimated 0.2–0.5%
 paid share the expected outcome is no prize despite a clean, on-brief line.
 
 ## Review revision (DeepSeek, round 1)
-Reviewer REVISE: cat-photos is the worn first-obvious image (discounted 5.6/10, expected ~700-2800/~7000); candidate 3 content-moderator scored 6.4/10 discounted and won pairwise on originality. Promoted candidate 3 (18 words, 110 chars) as final. Runner-up AI line retained above for comparison.
+Reviewer REVISE: cat-photos is the worn first-obvious image (discounted 5.6/10, expected ~700-2800/~7000); candidate 3 content-moderator scored 6.4/10 discounted and won pairwise on originality. Promoted candidate 3 (18 words, 110 chars) as final. Runner-up AI line retained above for comparison. GLM acceptance PASS (6.4/10 discounted, expected outside top 10 most likely, plausibly top 15–35%).
